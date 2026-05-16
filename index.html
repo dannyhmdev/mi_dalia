@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DALIA :')</title>
+<style>
+*{box-sizing:border-box}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url('dalia.jfif') no-repeat center center;
+  background-size: cover;
+  filter: blur(8px) brightness(0.6);
+  z-index: -2;
+}
+
+.overlay {
+  position: relative;
+  z-index: 1;
+  background: rgba(0,0,0,0.3);
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  opacity: 0;
+  animation: fadeIn 2s ease forwards;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: auto;
+  text-align: left;
+  opacity: 0;
+  animation: fadeIn 3s ease forwards;
+  animation-delay: 1s;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* 🌸 DALIAS MEJORADAS (SVG EMBEBIDO PARA QUE NO FALLE) */
+.dalia {
+  position: fixed;
+  top: -60px;
+  width: 32px;
+  height: 32px;
+  pointer-events: none;
+  animation: caer linear forwards;
+}
+
+.dalia::before {
+  content: "🌸"; /* emoji estable, no se rompe */
+  font-size: 28px;
+  display: block;
+}
+
+@keyframes caer {
+  0% {
+    transform: translateY(0) translateX(0) rotate(0deg);
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(50vh) translateX(40px) rotate(180deg);
+  }
+  100% {
+    transform: translateY(110vh) translateX(-40px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@media (min-width: 768px) {
+  h1 { font-size: 3rem; }
+  p { font-size: 1.2rem; }
+}
+</style>
+</head>
+<body>
+
+<div class="overlay">
+  <h1>Para la unica persona que ame DALIA🤍</h1>
+  <p id="texto"></p>
+</div>
+
+<audio id="musica" loop>
+  <source src="playa_juntos.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+// ✨ TEXTO EFECTO ESCRITURA
+const mensaje = `Sé lo primero que probablemente estás pensando antes de leer todo esto: “ay no, otro texto largo de Danny ebrio”. Y sí, es otro mensaje largo mío. Tal vez el último, tal vez no. Pero esta vez no voy a culpar al alcohol. Solo voy a ser sincero contigo.
+
+No sé si esto sirva para arreglar las cosas o para terminar definitivamente, pero ya no veo otra manera de continuar sin decir todo lo que siento. La decisión final será tuya.
+
+Te mandé solicitud en TikTok. Es tu decisión aceptarla o no. Subí cosas y tengo compartidos que reflejan cómo me sentí estos últimos meses: “a veces mal, a veces bien, a veces sobreviviendo”. No pienso borrar nada, porque también eso soy yo. Si te molesta, lo entiendo; y si no, también.
+
+Perdón, Dalia… pero toda esta semana estuve tomando para intentar no sentir tanto tu ausencia. Y hoy, en medio de todo esto, quiero decirte algo importante, algo que incluso fue una de las razones por las que fui a terapia:
+
+No es DEPENDENCIA EMOCIONAL. Porque sí puedo alejarme. Soy capaz de hacerlo. Pero cada noche decido no hacerlo porque todavía creo en nosotros, todavía creo que las cosas pueden mejorar. Claro que podría llenarme de orgullo, cerrar mi corazón y decir “ya fue”. Podría odiarte para hacer más fácil perderte. Soy capaz de hacerlo, porque así como amo intensamente, también puedo cerrarme por completo.
+
+Pero no quiero hacerlo.
+
+Perdóname por ser tan intenso. Perdóname por seguir insistiendo. Pero la verdad es que YO QUIERO QUE SEAS TÚ. Desde lo más profundo de mi corazón quiero que seas tú. No quiero conocer a nadie más. No quiero construir una vida con alguien más. Quiero presumirte, quiero que me presumas, quiero formar una familia contigo, quiero lograr cosas contigo, quiero estar en los momentos más felices de tu vida y también en los peores. Quiero ser el hombre que esté contigo en las buenas y en las malas. Lo quiero todo, pero contigo.
+
+También entiendo que tú estás pasando por algo. No sé si es un bloqueo emocional o si te estás enfocando tanto en ti misma que terminaste alejándote emocionalmente de nosotros. No lo sé. Y trato de entenderte siempre. Pero también sé que probablemente nada de lo que digo hoy te conmueva como antes.
+
+Entiendo que quieras paz. Y créeme, eso es válido. Yo también quiero tranquilidad, pero contigo.
+
+Dalia, ahora mismo quizás no tengo mucho que ofrecerte emocional, física o económicamente. Pero te juro que lucharía con todo por hacerte feliz. Porque TE AMO. Y perdóname si me equivoco, pero siento que tú ya no me amas de la misma manera… o al menos no con la intensidad suficiente para luchar por esto.
+
+Y creo que gran parte de eso empezó después de lo de tu celular.
+
+Sé perfectamente lo mucho que te dolió. Sé todo lo que significaba para ti, lo que había ahí, el esfuerzo detrás de conseguirlo y la forma en que yo destruí todo eso. Y siento que desde ese momento algo dentro de ti cambió conmigo. No creo que no quieras superarlo; creo que simplemente todavía no puedes, porque el dolor sigue siendo más fuerte.
+
+Y aunque entiendo eso, también siento que sin darte cuenta te volviste muy cruel conmigo a veces. Y yo reacciono mal, me siento mal, me lleno de frustración… y terminamos destruyéndonos más.
+
+Y sí, probablemente merezco parte de ese trato por las consecuencias de lo que hice.
+
+No tengo cómo justificar mis errores. Lo único que puedo hacer es intentar ganarme tu perdón. Y créeme que lo intento todos los días. Pero hemos llegado a un punto donde siento que, haga lo que haga, siempre pesa más lo malo que hice que todo lo bueno que intento hacer ahora. Y tampoco te culpo completamente por eso.
+
+Me costó muchísimo entender que la persona que eres hoy conmigo también es consecuencia de todo lo que pasó entre nosotros. Así como yo también cambié por muchas cosas que vivimos. Ambos cometimos errores. Yo muchísimo más que tú. Pero el problema principal es que ninguno de los dos aprendió a resolver los conflictos de una manera sana.
+
+Y ahora estamos tan cansados, tan saturados y tan heridos por las actitudes del otro, que reaccionamos mal casi automáticamente.
+
+La última vez que nos vimos te dije que estaba yendo a terapia, y tú me dijiste que no me creías. Dalia… eso me destruyó. No porque dudaras, sino por la seguridad con la que lo dijiste. En ese momento sentí que te habías rendido completamente conmigo. Y aun así entendí por qué eres así conmigo: por todo lo que pasó.
+
+No quiero hacerme la víctima, pero tampoco quiero cargar solo con el papel de monstruo. Ambos somos consecuencia de todo lo que vivimos.
+
+Y sinceramente creo que la única forma de ESTAR BIEN JUNTOS es aprender a lidiar el uno con el otro. Porque si algo aprendí contigo es que cuando algo realmente vale la pena, NO ES FÁCIL.
+
+Si somos honestos, los dos somos orgullosos. Los dos queremos tener razón. Los dos somos emocionales, intensos y explosivos cuando estamos heridos. En cualquier otra circunstancia probablemente ni siquiera nos habríamos soportado. Pero aun así hubo un tiempo —y no fue una semana ni un mes— en el que fuimos increíblemente felices.
+
+Nos entendíamos. Nos amábamos de verdad. Y eso es lo que más me duele: saber que fue real.
+
+Nunca en mi vida sentí algo tan fuerte por alguien. Cuando te decía “te amo”, lo sentía de verdad. Y todavía lo siento. TE AMOOOO, Dalia. TE AMO HOY COMO NO TE IMAGINAS. Y no voy a culpar a la música, ni al alcohol, ni a la nostalgia. Es algo real.
+
+Por un momento pensé que tal vez tú tenías razón y que era dependencia emocional. Pero no. Estoy seguro de que podría alejarme usando mis propios métodos. Así como también estoy seguro de que daría la vida por ti, aunque eso afectaría a las personas que más amo después de ti: mis padres y mi hermana.
+
+Y aun así no me arrepiento de amarte.
+
+Pero también necesito ser sincero contigo: hoy no me siento amado por ti.
+
+Sé que das cosas de ti, pero para mí ya no es suficiente. Quiero sentirme amado de la misma manera en que intento hacerte sentir amada. Quiero tu mirada, tus ganas, tu cariño, tus detalles. Quiero sentir que estás orgullosa de estar conmigo.
+
+Porque últimamente siento que me tratas bien solo por momentos, pero la mayor parte del tiempo me siento como un amigo reemplazable. Me ignoras incluso cuando ambos sabemos que, cuando alguien te importa, encuentras aunque sea un minuto para decir “perdón, estaba ocupada”, “te quiero”, “¿cómo estás?”. Y eso duele.
+
+También siento que muchas veces minimizas las cosas que hago por ti, como si para mí fueran fáciles o insignificantes. Y por encima de todo, siento que ahora solo piensas en TI y ya no en un NOSOTROS.
+
+Y sí, sé que puede sonar ridículo, pero cosas pequeñas me hacían sentir excluido de tu vida. Por ejemplo, cuando hablabas de “mi cocina”, “mi familia”, “mis cosas”… yo deseaba sentir que en algún momento me veías dentro de ese futuro. Aunque fuera en una frase pequeña. Aunque fuera en un “algún día tú estarás aquí conmigo”.
+
+Porque muchas veces me sentí demasiado lejos de tu futuro.
+
+Nunca supe cómo decirte todo esto porque tengo muchísimo miedo de expresar cómo me siento. Pero hoy quería hacerlo.
+
+Porque NECESITAMOS TENER LAS PUTAS CONVERSACIONES INCÓMODAS.
+
+No podemos seguir evadiendo las cosas. No podemos seguir fingiendo que el tiempo arreglará todo solo. Dalia, tú muchas veces dices que evadir te ayudó, pero míralo bien… ¿realmente te ayudó? Yo siento que no. Siento que muchas de tus relaciones terminaron mal justamente porque evitabas afrontar lo que dolía.
+
+Y yo también necesito aprender. Necesito que me digas en qué me equivoco y que me hagas entenderlo, aunque sea incómodo. Porque si no hablamos de verdad, jamás vamos a entendernos.
+
+Yo tengo que aprender a escucharte sin reaccionar mal. Y tú tienes que aprender a comunicar las cosas antes de explotar o alejarte.
+
+Dalia, me da muchísima pena que un amor tan puro y real haya terminado convirtiéndose en esto. Tu falta de valentía para afrontar algunas cosas y mi falta de comprensión hicieron muchísimo daño. Pero aun así creo que todavía estamos a tiempo.
+
+No me digas que “ya pasaron cosas y no se puede cambiar”, porque sí se puede. Podemos ser mejores.
+
+Fui a terapia. Hablé con personas que quiero y en quienes confío muchísimo. Y todos coincidieron en algo: nuestros problemas NO SON IMPOSIBLES. El verdadero problema es que no sabemos resolver los conflictos.
+
+Porque incluso si algún día nos separamos y hacemos nuestras vidas con otras personas, los problemas volverán a existir. Y EVADIR nunca va a funcionar para siempre.
+
+Tenemos que aprender a escuchar. A hablar. A afrontar. A dejar de destruirnos cuando algo duele.
+
+Así que sí, estamos en un punto crítico.
+
+Y yo estoy dispuesto a intentarlo de verdad. Estoy dispuesto a escucharte, a mejorar día a día, a reconstruir lo que fuimos, a enfrentar problemas contigo, a aprender a amarnos mejor. Porque tenemos 26 años, Dalia. No podemos seguir manejando las cosas así.
+
+TENEMOS QUE SER MEJORES.
+
+La pregunta es: ¿tú también estás dispuesta?
+
+¿Estás dispuesta a dejar de EVADIR las cosas, a tener esas conversaciones incómodas, a aprender a resolver conflictos y a luchar para recuperar ese amor tan real que tuvimos?
+
+No tienes que responder hoy ni mañana. Pero sí necesito una respuesta antes del 20.
+
+Si tu respuesta es sí, entonces todavía podemos construir algo bueno, bonito y real.
+
+Y si no respondes, entenderé que la respuesta es no.
+
+Sea cual sea tu decisión, no voy a insistir más. No te odio. No te deseo el mal. Solo me duele profundamente en lo que nos convertimos después de todo lo hermoso que fuimos.
+
+Pero de verdad creo que no todo está perdido.
+
+No por idealismo, sino porque todavía somos dos personas adultas que podrían arreglar esto… si ambos realmente quieren hacerlo.
+`;
+
+const contenedor = document.getElementById('texto');
+let i = 0;
+
+function escribir() {
+  if (i < mensaje.length) {
+    const char = mensaje.charAt(i);
+    contenedor.innerHTML += char === '\n' ? '<br>' : char;
+    i++;
+    setTimeout(escribir, 25);
+  }
+}
+
+// 🌸 DALIAS LENTAS Y SUAVES
+function crearDalia(x = null) {
+  const d = document.createElement('div');
+  d.className = 'dalia';
+
+  const left = x !== null ? x : Math.random() * 100;
+  d.style.left = left + 'vw';
+
+  const size = 22 + Math.random() * 20;
+  d.style.fontSize = size + 'px';
+
+  const duration = 10 + Math.random() * 8; // MÁS LENTO
+  d.style.animationDuration = duration + 's';
+
+  document.body.appendChild(d);
+
+  setTimeout(() => d.remove(), duration * 1000);
+}
+
+// lluvia lenta
+setInterval(() => {
+  crearDalia();
+}, 500);
+
+// toque pantalla
+window.addEventListener('click', (e) => {
+  const x = (e.clientX / window.innerWidth) * 100;
+  for (let i = 0; i < 12; i++) {
+    crearDalia(x);
+  }
+
+  // iniciar música (por bloqueo de autoplay)
+  const audio = document.getElementById('musica');
+  audio.play();
+});
+
+// iniciar texto
+escribir();
+</script>
+
+</body>
+</html>
